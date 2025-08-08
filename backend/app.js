@@ -25,6 +25,6 @@ app.get('/api', async (req, res) => {
   }
 });
 
-app.listen(port, () => {
+app.listen(port, '0.0.0.0', () => {
   console.log(`Backend listening at http://localhost:${port}`);
 });
